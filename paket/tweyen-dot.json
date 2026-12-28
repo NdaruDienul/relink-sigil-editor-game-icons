@@ -1,0 +1,17 @@
+{
+  "nama": "Tweyen DoT (first version)",
+  "level": 15,
+  "sigil": [
+    ["ATK", "DMG Cap"], ["ATK", "DMG Cap"], ["ATK", "Critical Hit Rate"],
+    ["Stun Power", "DMG Cap"], ["Stun Power", "Supplementary DMG"],
+    ["Tyranny", "Aegis"], ["Berserker", "Guts"], ["Berserker", "Critical Hit DMG"],
+    ["DMG Cap", "Critical Hit Rate"], ["Supplementary DMG", "Quick Cooldown"],
+    ["Dark Huntress's Warpath", "Stun Power"], ["Dark Huntress's Volley", "Autorevive"]
+  ],
+  "summon": [
+    ["Lilith", "Tyranny", 15, "Attack Power Up", 3000],
+    ["Lucilius", "Berserker Echo", 15, "Attack Power Up", 3000],
+    ["Rolan", "War Elemental", 15, "Attack Power Up", 3000],
+    ["Beelzebub", "Supplementary DMG", 15, "Attack Power Up", 3000]
+  ]
+}

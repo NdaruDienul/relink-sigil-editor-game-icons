@@ -1,0 +1,63 @@
+{
+ "nama": "Katalina Army of Two",
+ "level": 15,
+ "sigil": [
+  [
+   "Stun Power",
+   "DMG Cap"
+  ],
+  [
+   "Stun Power",
+   "Quick Cooldown"
+  ],
+  [
+   "Stun Power",
+   "Uplift"
+  ],
+  [
+   "HP",
+   "DMG Cap"
+  ],
+  [
+   "HP",
+   "Fatebreaker"
+  ],
+  [
+   "Celestial Aqua",
+   "Celestial Ventus"
+  ],
+  [
+   "Celestial Lumen",
+   "DMG Cap"
+  ],
+  [
+   "Supplementary DMG",
+   "Supplementary DMG"
+  ],
+  [
+   "Improved Dodge",
+   "Supplementary DMG"
+  ],
+  [
+   "Flight over Fight",
+   "Nimble Onslaught"
+  ],
+  [
+   "Guardian's Conviction",
+   "Guardian's Honor"
+  ],
+  [
+   "Guardian's Warpath",
+   "Stamina"
+  ]
+ ],
+ "summon": [],
+ "stone": [
+  [
+   "WEP_PL0200_06",
+   "Weak Point DMG",
+   "Autorevive",
+   "Potion Hoarder"
+  ]
+ ]
+}

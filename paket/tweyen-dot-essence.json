@@ -1,0 +1,12 @@
+{
+ "nama": "Tweyen DoT (Essence)",
+ "level": 15,
+ "sigil": [
+  ["Dark Huntress's Volley", "Drain"], ["Dark Huntress's Warpath", "HP"],
+  ["ATK", "Fatebreaker"], ["HP", "Tyranny"],
+  ["Stun Power", "DMG Cap"], ["Stun Power", "DMG Cap"], ["Stun Power", "DMG Cap"],
+  ["Supplementary DMG", "Supplementary DMG"], ["Celestial Terra", "Celestial Lumen"],
+  ["Stamina", "ATK"], ["Stamina", "HP"], ["DMG Cap", "ATK"]
+ ],
+ "summon": []
+}

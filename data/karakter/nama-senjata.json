@@ -1,0 +1,1202 @@
+{
+"f0b50dae": [
+"WEP_PL0000_01",
+"Traveller's Sword",
+"Gran"
+],
+"ac65075c": [
+"WEP_PL0000_01",
+"Traveller's Sword",
+"Gran"
+],
+"11e6966a": [
+"WEP_PL0000_02",
+"Durandal",
+"Gran"
+],
+"d7cee3b8": [
+"WEP_PL0000_03",
+"Sword of Eos",
+"Gran"
+],
+"77ab0809": [
+"WEP_PL0000_03",
+"Sword of Eos, the Star Key",
+"Gran"
+],
+"57e95993": [
+"WEP_PL0000_04",
+"Albacore Blade",
+"Gran"
+],
+"cf9c4808": [
+"WEP_PL0000_05",
+"Ultima Sword",
+"Gran"
+],
+"e6518d5a": [
+"WEP_PL0000_06",
+"Seven-Star Sword",
+"Gran"
+],
+"0d7b7a95": [
+"WEP_PL0000_06",
+"Seven-Star Sword, Celestial",
+"Gran"
+],
+"b9d3bdb9": [
+"b9d3bdb9",
+"False Sword of the Apocalypse",
+"Gran"
+],
+"c8736136": [
+"c8736136",
+"Sword of Eos",
+"Gran"
+],
+"d4ced80e": [
+"WEP_PL0100_01",
+"Partenza",
+"Djeeta"
+],
+"c2d446f7": [
+"WEP_PL0100_01",
+"Partenza",
+"Djeeta"
+],
+"5cecd788": [
+"WEP_PL0100_02",
+"Durandal",
+"Djeeta"
+],
+"0e0287dc": [
+"WEP_PL0100_03",
+"Sword of Eos",
+"Djeeta"
+],
+"24c815ab": [
+"24c815ab",
+"Sword of Eos",
+"Djeeta"
+],
+"1e90adb4": [
+"WEP_PL0100_03",
+"Sword of Eos, the Star Key",
+"Djeeta"
+],
+"4e2093ba": [
+"WEP_PL0100_04",
+"Albacore Blade",
+"Djeeta"
+],
+"32ee4d8a": [
+"WEP_PL0100_05",
+"Ultima Sword",
+"Djeeta"
+],
+"c9fcccc6": [
+"WEP_PL0100_06",
+"Seven-Star Sword",
+"Djeeta"
+],
+"e5d2832b": [
+"e5d2832b",
+"Seven-Star Sword",
+"Djeeta"
+],
+"ce12662a": [
+"WEP_PL0100_06",
+"Seven-Star Sword, Celestial",
+"Djeeta"
+],
+"c8263fe1": [
+"c8263fe1",
+"False Sword of the Apocalypse",
+"Djeeta"
+],
+"3b2082b6": [
+"WEP_PL0200_01",
+"Rukalsa",
+"Katalina"
+],
+"3d596697": [
+"WEP_PL0200_02",
+"Flame Rapier",
+"Katalina"
+],
+"8b8fcb4e": [
+"WEP_PL0200_03",
+"Murgleis",
+"Katalina"
+],
+"288d5590": [
+"WEP_PL0200_03",
+"Murgleis, the Azure Oath",
+"Katalina"
+],
+"2d9be4cc": [
+"WEP_PL0200_04",
+"Luminiera Sword Omega",
+"Katalina"
+],
+"e1b27a1c": [
+"WEP_PL0200_05",
+"Ephemeron",
+"Katalina"
+],
+"e04031cf": [
+"WEP_PL0200_06",
+"Blutgang",
+"Katalina"
+],
+"a44b08bf": [
+"WEP_PL0200_06",
+"Blutgang, Blade of Refuge",
+"Katalina"
+],
+"ba30bd26": [
+"WEP_PL0300_01",
+"Flintspike",
+"Rackam"
+],
+"44b508fa": [
+"WEP_PL0300_02",
+"Wheellock Axe",
+"Rackam"
+],
+"4e1ab7bb": [
+"WEP_PL0300_03",
+"Benedia",
+"Rackam"
+],
+"d5e0bf7f": [
+"WEP_PL0300_03",
+"Benedia, Azure Ammunition",
+"Rackam"
+],
+"e7c972e6": [
+"WEP_PL0300_04",
+"Tiamat Bolt Omega",
+"Rackam"
+],
+"6de3c01c": [
+"WEP_PL0300_05",
+"Stormcloud",
+"Rackam"
+],
+"f1845e70": [
+"WEP_PL0300_06",
+"Freikugel",
+"Rackam"
+],
+"7b5d7822": [
+"WEP_PL0300_06",
+"Freikugel, the Purifier",
+"Rackam"
+],
+"c54b8fe6": [
+"WEP_PL0400_01",
+"Little Witch Scepter",
+"Io"
+],
+"c88be9ee": [
+"WEP_PL0400_02",
+"Zhezl",
+"Io"
+],
+"22e79816": [
+"WEP_PL0400_03",
+"Gambanteinn",
+"Io"
+],
+"56676778": [
+"WEP_PL0400_03",
+"Gambanteinn, Staff of Hope",
+"Io"
+],
+"be1ba9e3": [
+"WEP_PL0400_04",
+"Colossus Cane Omega",
+"Io"
+],
+"f0748132": [
+"WEP_PL0400_05",
+"Tupsimati",
+"Io"
+],
+"febac81a": [
+"WEP_PL0400_06",
+"Caduceus",
+"Io"
+],
+"1779cd60": [
+"WEP_PL0400_06",
+"Caduceus, Immortal Coil",
+"Io"
+],
+"bfdd3ae2": [
+"WEP_PL0500_01",
+"Dreyse",
+"Eugen"
+],
+"55a28f62": [
+"WEP_PL0500_02",
+"Matchlock",
+"Eugen"
+],
+"9249b9ca": [
+"WEP_PL0500_03",
+"AK-4A",
+"Eugen"
+],
+"b5341662": [
+"WEP_PL0500_03",
+"AK-4A, the Suppressor",
+"Eugen"
+],
+"ee6cd89e": [
+"WEP_PL0500_04",
+"Leviathan Muzzle",
+"Eugen"
+],
+"fd9e2000": [
+"WEP_PL0500_05",
+"Clarion",
+"Eugen"
+],
+"3f39b5eb": [
+"WEP_PL0500_06",
+"Draconic Fire",
+"Eugen"
+],
+"b3003c9b": [
+"WEP_PL0500_06",
+"Draconic Fire, Charring Breath",
+"Eugen"
+],
+"071c082e": [
+"WEP_PL0600_01",
+"Egoism",
+"Rosetta"
+],
+"1bcd26bc": [
+"WEP_PL0600_02",
+"Sword Breaker",
+"Rosetta"
+],
+"e92002ca": [
+"WEP_PL0600_03",
+"Love Eternal",
+"Rosetta"
+],
+"93244909": [
+"WEP_PL0600_03",
+"Love Eternal, Forevermore",
+"Rosetta"
+],
+"6c382cfb": [
+"WEP_PL0600_04",
+"Rose Crystal Knife",
+"Rosetta"
+],
+"f733ddd2": [
+"WEP_PL0600_05",
+"Cortana",
+"Rosetta"
+],
+"07bb324c": [
+"WEP_PL0600_06",
+"Dagger of Bahamut Coda",
+"Rosetta"
+],
+"bcd65f7d": [
+"WEP_PL0600_06",
+"Primal Dagger of Bahamut Coda",
+"Rosetta"
+],
+"b29038db": [
+"WEP_PL0700_01",
+"Geisterpeitsche",
+"Ferry"
+],
+"73263fe6": [
+"WEP_PL0700_02",
+"Leather Belt",
+"Ferry"
+],
+"2a924378": [
+"WEP_PL0700_06",
+"Erinnerung",
+"Ferry"
+],
+"45addf75": [
+"WEP_PL0700_06",
+"Erinnerung, From Beyond",
+"Ferry"
+],
+"6bb5e5fd": [
+"WEP_PL0700_04",
+"Flame Lit Curl",
+"Ferry"
+],
+"3e331e1e": [
+"WEP_PL0700_05",
+"Live Wire",
+"Ferry"
+],
+"0fae326f": [
+"WEP_PL0700_03",
+"Ethereal Lasher",
+"Ferry"
+],
+"33d018e0": [
+"WEP_PL0700_03",
+"Ethereal Lasher, Fleeting End",
+"Ferry"
+],
+"3ec1d082": [
+"WEP_PL0800_01",
+"Altachiara",
+"Lancelot"
+],
+"0ec52ea3": [
+"WEP_PL0800_02",
+"Hoarfrost Blade Persius",
+"Lancelot"
+],
+"72aae787": [
+"WEP_PL0800_05",
+"Knight of Ice",
+"Lancelot"
+],
+"4ca01db9": [
+"WEP_PL0800_05",
+"Knight of Ice, the Silver Blur",
+"Lancelot"
+],
+"1b09a462": [
+"WEP_PL0800_04",
+"Vegalta",
+"Lancelot"
+],
+"209aa176": [
+"WEP_PL0800_03",
+"Blanc Comme Neige",
+"Lancelot"
+],
+"7027741c": [
+"WEP_PL0800_06",
+"Damascus Knife",
+"Lancelot"
+],
+"9ffa80bb": [
+"WEP_PL0800_06",
+"Damascus Knife, the Unseen",
+"Lancelot"
+],
+"283cc36b": [
+"WEP_PL0900_01",
+"Alabarda",
+"Vane"
+],
+"68aaf1a0": [
+"WEP_PL0900_02",
+"Swan",
+"Vane"
+],
+"776ca5a8": [
+"WEP_PL0900_03",
+"Treuer Krieger",
+"Vane"
+],
+"f7c7b5dc": [
+"WEP_PL0900_03",
+"Treuer Krieger, the Dauntless",
+"Vane"
+],
+"3869e1c6": [
+"WEP_PL0900_04",
+"Ukonvasara",
+"Vane"
+],
+"515b69c7": [
+"WEP_PL0900_05",
+"Blossom Axe",
+"Vane"
+],
+"c84002e0": [
+"WEP_PL0900_06",
+"Mjolnir",
+"Vane"
+],
+"227b690e": [
+"WEP_PL0900_06",
+"Mjolnir, Thunderous Crusher",
+"Vane"
+],
+"159ca5b6": [
+"WEP_PL1000_01",
+"Flamberge",
+"Percival"
+],
+"3679a543": [
+"WEP_PL1000_02",
+"Lohengrin",
+"Percival"
+],
+"98f8ca3e": [
+"WEP_PL1000_05",
+"Lord of Flames",
+"Percival"
+],
+"b3ddaae1": [
+"WEP_PL1000_05",
+"Lord of Flames, Exalted Reign",
+"Percival"
+],
+"980058ed": [
+"WEP_PL1000_04",
+"Joyeuse",
+"Percival"
+],
+"9712fdf2": [
+"WEP_PL1000_03",
+"Antwerp",
+"Percival"
+],
+"84bf5de8": [
+"WEP_PL1000_06",
+"Gottfried",
+"Percival"
+],
+"9f671440": [
+"WEP_PL1000_06",
+"Gottfried, the White Fang",
+"Percival"
+],
+"beffb034": [
+"WEP_PL1100_01",
+"Integrity",
+"Siegfried"
+],
+"5e36b1dd": [
+"WEP_PL1100_02",
+"Broadsword of Earth",
+"Siegfried"
+],
+"4c3a7f95": [
+"WEP_PL1100_03",
+"Ascalon",
+"Siegfried"
+],
+"361e2d95": [
+"WEP_PL1100_03",
+"Ascalon, Dragon's Bane",
+"Siegfried"
+],
+"c1f29178": [
+"WEP_PL1100_04",
+"Hrunting",
+"Siegfried"
+],
+"49d10f32": [
+"WEP_PL1100_05",
+"Windhose",
+"Siegfried"
+],
+"e82df9ec": [
+"WEP_PL1100_06",
+"Balmung",
+"Siegfried"
+],
+"2f639454": [
+"WEP_PL1100_06",
+"Balmung, the Blue Blaze",
+"Siegfried"
+],
+"253333c3": [
+"WEP_PL1200_01",
+"Claíomh Solais",
+"Charlotta"
+],
+"ddc86786": [
+"WEP_PL1200_02",
+"Arondight",
+"Charlotta"
+],
+"761a3597": [
+"WEP_PL1200_03",
+"Claidheamh Soluis",
+"Charlotta"
+],
+"1d0e9a84": [
+"WEP_PL1200_03",
+"Claidheamh Soluis, the Radiant",
+"Charlotta"
+],
+"33d3457f": [
+"WEP_PL1200_04",
+"Ushumgal",
+"Charlotta"
+],
+"f71832ef": [
+"WEP_PL1200_05",
+"Sahrivar",
+"Charlotta"
+],
+"687ece62": [
+"WEP_PL1200_06",
+"Galatine",
+"Charlotta"
+],
+"847bd571": [
+"WEP_PL1200_06",
+"Galatine, Trinity's Wrath",
+"Charlotta"
+],
+"bc7f89fb": [
+"WEP_PL1300_01",
+"Kiku-Ichimonji",
+"Yodarha"
+],
+"8bc0176a": [
+"WEP_PL1300_02",
+"Asura",
+"Yodarha"
+],
+"b5c31ab2": [
+"WEP_PL1300_03",
+"Fudo-Kuniyuki",
+"Yodarha"
+],
+"51836359": [
+"WEP_PL1300_03",
+"Fudo-Kuniyuki, Scarlet Glory",
+"Yodarha"
+],
+"64368c4a": [
+"WEP_PL1300_04",
+"Higurashi",
+"Yodarha"
+],
+"8b4a2615": [
+"WEP_PL1300_05",
+"Xeno Phantom Demon Blade",
+"Yodarha"
+],
+"a1f477d6": [
+"WEP_PL1300_06",
+"Swordfish",
+"Yodarha"
+],
+"f6ff4cb2": [
+"WEP_PL1300_06",
+"Swordfish, Tipper of Scales",
+"Yodarha"
+],
+"db043dd7": [
+"WEP_PL1400_01",
+"Nakamaki Nodachi",
+"Narmaya"
+],
+"dcc43052": [
+"WEP_PL1400_02",
+"Kotetsu",
+"Narmaya"
+],
+"099c8066": [
+"WEP_PL1400_03",
+"Venustas",
+"Narmaya"
+],
+"afbd8b45": [
+"WEP_PL1400_03",
+"Venustas, the Sacred Gift",
+"Narmaya"
+],
+"11d39ce1": [
+"WEP_PL1400_04",
+"Fluorithium Blade",
+"Narmaya"
+],
+"4ce111fe": [
+"WEP_PL1400_05",
+"Blade of Purification",
+"Narmaya"
+],
+"fff2f00f": [
+"WEP_PL1400_06",
+"Ameno Habakiri",
+"Narmaya"
+],
+"a44eb1b4": [
+"WEP_PL1400_06",
+"Ameno Habakiri, the Beheader",
+"Narmaya"
+],
+"18b2fc0e": [
+"WEP_PL1500_01",
+"Brahma Gauntlet",
+"Ghandagoza"
+],
+"630d33d5": [
+"WEP_PL1500_02",
+"Rope Knuckles",
+"Ghandagoza"
+],
+"f4c1de98": [
+"WEP_PL1500_04",
+"Golden Fists of Ura",
+"Ghandagoza"
+],
+"48110ba3": [
+"WEP_PL1500_04",
+"Golden Fists of Ura, No Mercy",
+"Ghandagoza"
+],
+"b70179f1": [
+"WEP_PL1500_03",
+"Crimson Finger",
+"Ghandagoza"
+],
+"ad5e2984": [
+"WEP_PL1500_05",
+"Arkab",
+"Ghandagoza"
+],
+"ab6678d2": [
+"WEP_PL1500_06",
+"Sky Piercer",
+"Ghandagoza"
+],
+"cd8ca605": [
+"WEP_PL1500_06",
+"Sky Piercer, the Apex Fist",
+"Ghandagoza"
+],
+"cb5a08cd": [
+"WEP_PL1600_01",
+"Spear of Arvess",
+"Zeta"
+],
+"0a9b7790": [
+"WEP_PL1600_02",
+"Sunspot Spear",
+"Zeta"
+],
+"02352554": [
+"WEP_PL1600_03",
+"Brionac",
+"Zeta"
+],
+"292c88e4": [
+"WEP_PL1600_03",
+"Brionac, the Dominant",
+"Zeta"
+],
+"da6ef17e": [
+"WEP_PL1600_04",
+"Gisla",
+"Zeta"
+],
+"abe40e34": [
+"WEP_PL1600_05",
+"Huanglong Spear",
+"Zeta"
+],
+"304e4448": [
+"WEP_PL1600_06",
+"Gae Bulg",
+"Zeta"
+],
+"80ad3aeb": [
+"WEP_PL1600_06",
+"Gae Bulg, Impaler of Ruin",
+"Zeta"
+],
+"b03ea930": [
+"WEP_PL1700_01",
+"Great Scythe Grynoth",
+"Vaseraga"
+],
+"d055a41e": [
+"WEP_PL1700_02",
+"Alsarav",
+"Vaseraga"
+],
+"bddcd5e3": [
+"WEP_PL1700_03",
+"Wurtzite Scythe",
+"Vaseraga"
+],
+"dd177582": [
+"WEP_PL1700_03",
+"Wurtzite Scythe, Reaper's Hand",
+"Vaseraga"
+],
+"dfe5c297": [
+"WEP_PL1700_04",
+"Soul Eater",
+"Vaseraga"
+],
+"17dac878": [
+"WEP_PL1700_05",
+"Cosmic Scythe",
+"Vaseraga"
+],
+"411c89ed": [
+"WEP_PL1700_06",
+"Ereshkigal",
+"Vaseraga"
+],
+"419b3cc0": [
+"WEP_PL1700_06",
+"Ereshkigal, Impending Doom",
+"Vaseraga"
+],
+"56b2ba37": [
+"WEP_PL1800_01",
+"Magnum Opus",
+"Cagliostro"
+],
+"f0951249": [
+"WEP_PL1800_02",
+"Dream Atlas",
+"Cagliostro"
+],
+"06f51a26": [
+"WEP_PL1800_03",
+"Transmigration Tome",
+"Cagliostro"
+],
+"6c6d9083": [
+"WEP_PL1800_03",
+"Transmigration Tome, Infinity",
+"Cagliostro"
+],
+"c4112ee6": [
+"WEP_PL1800_04",
+"Sacred Codex",
+"Cagliostro"
+],
+"480fa83f": [
+"WEP_PL1800_05",
+"Arshivelle",
+"Cagliostro"
+],
+"7bff8253": [
+"WEP_PL1800_06",
+"Zosimos",
+"Cagliostro"
+],
+"6a9d3dd0": [
+"WEP_PL1800_06",
+"Zosimos, the Unabridged Truth",
+"Cagliostro"
+],
+"7463358a": [
+"WEP_PL1900_01",
+"Ragnarok",
+"Id"
+],
+"0940d965": [
+"WEP_PL1900_02",
+"Aviaeth Faussart",
+"Id"
+],
+"95acad77": [
+"WEP_PL1900_03",
+"Susanoo",
+"Id"
+],
+"7a0a0e34": [
+"WEP_PL1900_03",
+"Susanoo, the Condemner",
+"Id"
+],
+"495424b5": [
+"WEP_PL1900_04",
+"Premium Sword",
+"Id"
+],
+"82a244a3": [
+"WEP_PL1900_05",
+"Ecke Sachs",
+"Id"
+],
+"1de38944": [
+"WEP_PL1900_06",
+"Sword of Bahamut",
+"Id"
+],
+"4d9b69a5": [
+"WEP_PL1900_06",
+"Primal Sword of Bahamut",
+"Id"
+],
+"f7d69475": [
+"WEP_PL2100_01",
+"Apprentice",
+"Sandalphon"
+],
+"a626f67e": [
+"WEP_PL2100_04",
+"Sword of Michael",
+"Sandalphon"
+],
+"dfbb5727": [
+"WEP_PL2100_06",
+"Efes",
+"Sandalphon"
+],
+"d016feb3": [
+"WEP_PL2100_06",
+"Efes, Heaven's Terminus",
+"Sandalphon"
+],
+"ad915067": [
+"WEP_PL2100_07",
+"World Ender",
+"Sandalphon"
+],
+"1e8011eb": [
+"WEP_PL2100_07",
+"World Ender, the Fated Edge",
+"Sandalphon"
+],
+"db8ed674": [
+"WEP_PL2200_01",
+"Sette di Spade",
+"Seofon"
+],
+"70fd3c94": [
+"WEP_PL2200_04",
+"Spada di Vento",
+"Seofon"
+],
+"74d764b7": [
+"WEP_PL2200_06",
+"Sword of Eternal Splendor",
+"Seofon"
+],
+"1ea819a4": [
+"WEP_PL2200_06",
+"Sword of Eternal Splendor, Seven Eras",
+"Seofon"
+],
+"fa5f32d5": [
+"WEP_PL2200_07",
+"Gateway-Star Sword",
+"Seofon"
+],
+"02e70de2": [
+"WEP_PL2200_07",
+"Gateway-Star Sword, Seven Winks",
+"Seofon"
+],
+"6c8f9232": [
+"WEP_PL2300_01",
+"Bow of Dismissal",
+"Tweyen"
+],
+"91ddc1f1": [
+"WEP_PL2300_04",
+"Hercules",
+"Tweyen"
+],
+"1064441e": [
+"WEP_PL2300_06",
+"Bow of Eternal Splendor",
+"Tweyen"
+],
+"40204755": [
+"WEP_PL2300_06",
+"Bow of Eternal Splendor, Two Fangs",
+"Tweyen"
+],
+"4cba06d8": [
+"WEP_PL2300_07",
+"Desolation-Crown Bow",
+"Tweyen"
+],
+"7dd506a3": [
+"WEP_PL2300_07",
+"Desolation-Crown Bow, Two Feuds",
+"Tweyen"
+],
+"121cd3fd": [
+"WEP_PL2400_01",
+"Contester",
+"Gallanza"
+],
+"3c667a36": [
+"WEP_PL2400_03",
+"Claw of the Dragonslayer",
+"Gallanza"
+],
+"7f10010d": [
+"WEP_PL2400_03",
+"Claw of the Dragonslayer, Havoc",
+"Gallanza"
+],
+"60720167": [
+"WEP_PL2400_04",
+"Two-by-Four",
+"Gallanza"
+],
+"10180036": [
+"WEP_PL2400_06",
+"Invincible",
+"Gallanza"
+],
+"5de1b311": [
+"WEP_PL2400_06",
+"Invincible, the Wolf's Bite",
+"Gallanza"
+],
+"f76c20a2": [
+"WEP_PL2500_01",
+"Al Fine",
+"Maglielle"
+],
+"1cc90cae": [
+"WEP_PL2500_03",
+"Excalibur",
+"Maglielle"
+],
+"802b09da": [
+"WEP_PL2500_03",
+"Excalibur, Anointed Sovereign",
+"Maglielle"
+],
+"eb3724b6": [
+"WEP_PL2500_04",
+"Exo Maitrah Karuna",
+"Maglielle"
+],
+"90f5b18f": [
+"WEP_PL2500_06",
+"Ricercar",
+"Maglielle"
+],
+"860ac3bf": [
+"WEP_PL2500_06",
+"Ricercar, Rich Echo",
+"Maglielle"
+],
+"5f516e5f": [
+"WEP_PL2600_01",
+"Embrasque Sword",
+"Beatrix"
+],
+"785a520a": [
+"WEP_PL2600_02",
+"Colossus Buster Ira",
+"Beatrix"
+],
+"969cf8c7": [
+"WEP_PL2600_03",
+"Gram",
+"Beatrix"
+],
+"78544a75": [
+"WEP_PL2600_03",
+"Gram, Dragonsbane",
+"Beatrix"
+],
+"a1c42adc": [
+"WEP_PL2600_04",
+"Onikiri Yasutsuna",
+"Beatrix"
+],
+"78b64e9b": [
+"WEP_PL2600_05",
+"Ridill",
+"Beatrix"
+],
+"6cff175c": [
+"WEP_PL2600_06",
+"Schrödinger",
+"Beatrix"
+],
+"a716d1f2": [
+"WEP_PL2600_06",
+"Schrödinger, Reality Bender",
+"Beatrix"
+],
+"daa4d559": [
+"WEP_PL2700_01",
+"Flamek Thunder",
+"Eustace"
+],
+"09cc74cf": [
+"WEP_PL2700_02",
+"Sephira Emerald Blaster",
+"Eustace"
+],
+"14b3ae92": [
+"WEP_PL2700_03",
+"Stratomizer",
+"Eustace"
+],
+"4fee9341": [
+"WEP_PL2700_03",
+"Stratomizer, the Cratermaker",
+"Eustace"
+],
+"8f6fa5d0": [
+"WEP_PL2700_04",
+"Nebuchad",
+"Eustace"
+],
+"3897a020": [
+"WEP_PL2700_05",
+"Ultima Gun",
+"Eustace"
+],
+"6eea0d21": [
+"WEP_PL2700_06",
+"Hraesvelgr",
+"Eustace"
+],
+"ded16fcf": [
+"WEP_PL2700_06",
+"Hraesvelgr, the Swift Eagle",
+"Eustace"
+],
+"75ec54d0": [
+"WEP_PL2800_01",
+"Mephisto's Waltz",
+"Fraux"
+],
+"6ec326d3": [
+"WEP_PL2800_03",
+"Radiant Pointe",
+"Fraux"
+],
+"1826996a": [
+"1826996a",
+"Radiant Pointe",
+"Fraux"
+],
+"64705e7b": [
+"WEP_PL2800_03",
+"Radiant Pointe, Whiteout",
+"Fraux"
+],
+"b927fca5": [
+"WEP_PL2800_04",
+"Scheherazade",
+"Fraux"
+],
+"d5eb1dee": [
+"WEP_PL2800_06",
+"Cross Road Shoes",
+"Fraux"
+],
+"ad99e05e": [
+"WEP_PL2800_06",
+"Cross Road Shoes, Sold Soul",
+"Fraux"
+],
+"9240d597": [
+"WEP_PL2900_01",
+"Hedera",
+"Fediel"
+],
+"1eb2b398": [
+"WEP_PL2900_03",
+"Morbus Rose",
+"Fediel"
+],
+"165f82f5": [
+"165f82f5",
+"Morbus Rose",
+"Fediel"
+],
+"219ee448": [
+"WEP_PL2900_03",
+"Morbus Rose, Wrested Petals",
+"Fediel"
+],
+"f7128b85": [
+"WEP_PL2900_04",
+"Zagar",
+"Fediel"
+],
+"cdb13688": [
+"WEP_PL2900_06",
+"Stygian Ornament",
+"Fediel"
+],
+"f0b8cf77": [
+"WEP_PL2900_06",
+"Stygian Ornament, Dark Wedge",
+"Fediel"
+],
+"cde3b884": [
+"cde3b884",
+"Ragnarok",
+"Id"
+],
+"b1c0e0c2": [
+"b1c0e0c2",
+"Apprentice",
+"Sandalphon"
+],
+"1f0bcdba": [
+"1f0bcdba",
+"Great Scythe Grynoth",
+"Vaseraga"
+],
+"095082ab": [
+"095082ab",
+"Rukalsa",
+"Katalina"
+],
+"6e59b0dd": [
+"6e59b0dd",
+"Spear of Arvess",
+"Zeta"
+],
+"08de4f36": [
+"08de4f36",
+"Flamek Thunder",
+"Eustace"
+],
+"407ca538": [
+"407ca538",
+"Traveller's Sword",
+"Gran"
+],
+"1a977f3f": [
+"1a977f3f",
+"Partenza",
+"Djeeta"
+],
+"1b0f29bf": [
+"1b0f29bf",
+"Sword of Eos",
+"Djeeta"
+],
+"90cda5f3": [
+"90cda5f3",
+"Flintspike",
+"Rackam"
+],
+"ee1ebc2e": [
+"ee1ebc2e",
+"Little Witch Scepter",
+"Io"
+],
+"cd19623a": [
+"WEP_PL2800_01",
+"Mephisto's Waltz",
+"Fraux"
+],
+"e45ed17f": [
+"WEP_PL2900_01",
+"Hedera",
+"Fediel"
+]
+}

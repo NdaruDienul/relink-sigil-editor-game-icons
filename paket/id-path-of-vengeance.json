@@ -1,0 +1,63 @@
+{
+ "nama": "Id Path of Vengeance",
+ "level": 15,
+ "sigil": [
+  [
+   "HP",
+   "DMG Cap"
+  ],
+  [
+   "HP",
+   "Fatebreaker"
+  ],
+  [
+   "Stun Power",
+   "DMG Cap"
+  ],
+  [
+   "Stun Power",
+   "DMG Cap"
+  ],
+  [
+   "Stun Power",
+   "Supplementary DMG"
+  ],
+  [
+   "Quick Charge",
+   "Celestial Ventus"
+  ],
+  [
+   "Greater Aegis",
+   "Supplementary DMG"
+  ],
+  [
+   "Improved Dodge",
+   "Celestial Lumen"
+  ],
+  [
+   "Steel Nerves",
+   "Celestial Aqua"
+  ],
+  [
+   "Stronghold",
+   "Supplementary DMG"
+  ],
+  [
+   "Potent Greens",
+   "Autorevive"
+  ],
+  [
+   "Versalis Foundation",
+   "Versalis Ignition"
+  ]
+ ],
+ "summon": [],
+ "stone": [
+  [
+   "WEP_PL1900_06",
+   "Stun Power",
+   "Potion Hoarder",
+   "Quick Charge"
+  ]
+ ]
+}

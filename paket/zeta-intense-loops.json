@@ -1,0 +1,63 @@
+{
+ "nama": "Zeta Intense Loops",
+ "level": 15,
+ "sigil": [
+  [
+   "Stun Power",
+   "DMG Cap"
+  ],
+  [
+   "Stun Power",
+   "Celestial Lumen"
+  ],
+  [
+   "HP",
+   "Fatebreaker"
+  ],
+  [
+   "HP",
+   "Celestial Aqua"
+  ],
+  [
+   "Nimble Onslaught",
+   "Supplementary DMG"
+  ],
+  [
+   "Greater Aegis",
+   "DMG Cap"
+  ],
+  [
+   "Stronghold",
+   "Supplementary DMG"
+  ],
+  [
+   "Steel Nerves",
+   "Improved Dodge"
+  ],
+  [
+   "Firm Stance",
+   "Celestial Ventus"
+  ],
+  [
+   "Potent Greens",
+   "Autorevive"
+  ],
+  [
+   "Crimson's Clout",
+   "Crimson's Flight"
+  ],
+  [
+   "Crimson's Warpath",
+   "DMG Cap"
+  ]
+ ],
+ "summon": [],
+ "stone": [
+  [
+   "WEP_PL1600_06",
+   "Stun Power",
+   "Supplementary DMG",
+   "Potion Hoarder"
+  ]
+ ]
+}
